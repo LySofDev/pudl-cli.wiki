@@ -1,8 +1,10 @@
-Start a new project:
+# Start a new project:
 
-`pudl new my-project`
+```
+pudl new my-project
+```
 
-or
+---
 
 ```
 mkdir my-project
