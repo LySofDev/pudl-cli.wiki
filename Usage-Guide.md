@@ -6,7 +6,7 @@ project/
     style.scss
     **/*.scss
   package.json
-  config.json
+  pudl.json
   views/
     **/*.pug
   
