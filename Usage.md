@@ -6,5 +6,5 @@ pudl new my-project
 
 ```
 mkdir my-project
-pudle init my-project
+pudl init my-project
 ```
