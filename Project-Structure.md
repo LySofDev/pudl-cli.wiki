@@ -9,5 +9,5 @@ project/
   pudl.json
   views/
     **/*.pug
-  
+  .gitignore
 ```
