@@ -9,3 +9,13 @@ Initialize a new `pudl` project. This action will copy the initial project files
 - project name
 - author name
 - author email
+
+#### Usage
+
+```
+pudl new my-project
+pudl new .
+pudl init
+pudl init .
+pudl init my-project
+```
